@@ -10,6 +10,8 @@ https://github.com/Jaeyoung-Lim/modudculab_ros
 
 https://github.com/PX4/Devguide/blob/master/en/ros/mavros_offboard.md
 
+http://docs.erlerobotics.com/simulation/vehicles/erle_copter/tutorial_3
+
 ### mocap(vicon) and VIO(ROVIO...)  
 https://github.com/PX4/Devguide/blob/master/en/ros/external_position_estimation.md
 
