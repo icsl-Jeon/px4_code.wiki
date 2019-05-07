@@ -12,3 +12,6 @@ https://github.com/PX4/Devguide/blob/master/en/ros/mavros_offboard.md
 
 ### mocap(vicon) and VIO(ROVIO...)  
 https://github.com/PX4/Devguide/blob/master/en/ros/external_position_estimation.md
+
+### mavros state message description
+https://mavlink.io/en/messages/common.html#MAV_STATE
