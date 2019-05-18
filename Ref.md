@@ -23,3 +23,6 @@ https://mavlink.io/en/messages/common.html#MAV_STATE
 
 ### Sik radio 
 http://docs.px4.io/en/telemetry/sik_radio.html
+
+### Flight modes 
+https://discuss.px4.io/t/change-mode-hold-auto/2714/5
