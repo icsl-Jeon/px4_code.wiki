@@ -18,6 +18,9 @@ https://github.com/PX4/Devguide/blob/master/en/ros/external_position_estimation.
 http://www.realhanbit.co.kr/books/12/pages/143/preview
 
 https://github.com/PX4/Firmware/issues/9002
+
+https://github.com/PX4/Firmware/issues/7408
+
 ### mavros state message description
 https://mavlink.io/en/messages/common.html#MAV_STATE
 
