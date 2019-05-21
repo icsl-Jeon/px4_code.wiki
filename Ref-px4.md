@@ -21,6 +21,10 @@ https://github.com/PX4/Firmware/issues/9002
 
 https://github.com/PX4/Firmware/issues/7408
 
+https://github.com/PX4/Firmware/issues/10172
+
+
+
 ### mavros state message description
 https://mavlink.io/en/messages/common.html#MAV_STATE
 
